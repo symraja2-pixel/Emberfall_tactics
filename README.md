@@ -30,3 +30,4 @@ MIT — see LICENSE.
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/symraja2-pixel/Emberfall_tactics/reward.svg)
 
 Bounty: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
+Bounty on make.fun
